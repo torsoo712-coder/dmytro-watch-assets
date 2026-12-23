@@ -1,0 +1,205 @@
+{
+  "project": "DMYTRO // CAPABILITIES TEST 01 \u2014 SUBMARINER CALIBRE 3235",
+  "totalFrames": 340,
+  "width": 1280,
+  "height": 720,
+  "aspectRatio": "16:9",
+  "fps": 12,
+  "sourceFps": 24,
+  "durationSeconds": 28.25,
+  "backgroundHex": "#000000",
+  "totalPayloadMB": 19.35,
+  "avgFrameKB": 58.3,
+  "posterPath": "poster.webp",
+  "previewVideoPath": "master_preview.mp4",
+  "framePathTemplate": "frames/frame_{index:04d}.webp",
+  "chapters": [
+    {
+      "id": "chapter-01-architecture",
+      "index": 1,
+      "sourceClip": "01.mp4",
+      "title": "Hero & Architecture Reveal",
+      "subtitle": "Full diagonal solid-body decompression",
+      "sourceTrimFrames24fps": [
+        0,
+        116
+      ],
+      "sourceTrimSeconds": [
+        0.0,
+        4.875
+      ],
+      "startFrame": 1,
+      "endFrame": 59,
+      "frameCount": 59,
+      "startProgress": 0.0,
+      "endProgress": 0.1711
+    },
+    {
+      "id": "chapter-02-macro-entry",
+      "index": 2,
+      "sourceClip": "02.mp4",
+      "title": "Macro Entry Into Calibre",
+      "subtitle": "100mm optical dolly into the mechanical core",
+      "sourceTrimFrames24fps": [
+        1,
+        119
+      ],
+      "sourceTrimSeconds": [
+        0.042,
+        5.0
+      ],
+      "startFrame": 60,
+      "endFrame": 118,
+      "frameCount": 59,
+      "startProgress": 0.174,
+      "endProgress": 0.3451
+    },
+    {
+      "id": "chapter-03-calibre-orbit",
+      "index": 3,
+      "sourceClip": "03.mp4",
+      "title": "Calibre 3235 Orbital Inspection",
+      "subtitle": "Balance wheel, Parachrom hairspring & perlage mainplate",
+      "sourceTrimFrames24fps": [
+        1,
+        119
+      ],
+      "sourceTrimSeconds": [
+        0.042,
+        5.0
+      ],
+      "startFrame": 119,
+      "endFrame": 178,
+      "frameCount": 60,
+      "startProgress": 0.3481,
+      "endProgress": 0.5221
+    },
+    {
+      "id": "chapter-04-sculptural-pullback",
+      "index": 4,
+      "sourceClip": "04.mp4",
+      "title": "Sculptural Pull-Back & Materials",
+      "subtitle": "Oystersteel, 18k yellow gold & Cerachrom bezel architecture",
+      "sourceTrimFrames24fps": [
+        1,
+        118
+      ],
+      "sourceTrimSeconds": [
+        0.042,
+        4.958
+      ],
+      "startFrame": 179,
+      "endFrame": 237,
+      "frameCount": 59,
+      "startProgress": 0.5251,
+      "endProgress": 0.6962
+    },
+    {
+      "id": "chapter-05-core-assembly",
+      "index": 5,
+      "sourceClip": "05.mp4",
+      "title": "Core Assembly & Frontal Transition",
+      "subtitle": "Coaxial alignment & dead-hold removal",
+      "sourceTrimFrames24fps": [
+        2,
+        88
+      ],
+      "sourceTrimSeconds": [
+        0.083,
+        3.708
+      ],
+      "startFrame": 238,
+      "endFrame": 280,
+      "frameCount": 43,
+      "startProgress": 0.6991,
+      "endProgress": 0.823
+    },
+    {
+      "id": "chapter-06-final-seal",
+      "index": 6,
+      "sourceClip": "06.mp4",
+      "title": "Final Seal, Light Sweep & Hero Lock",
+      "subtitle": "Bezel lock, studio rim-light sweep & closing 3/4 stance",
+      "sourceTrimFrames24fps": [
+        2,
+        119
+      ],
+      "sourceTrimSeconds": [
+        0.083,
+        5.0
+      ],
+      "startFrame": 281,
+      "endFrame": 340,
+      "frameCount": 60,
+      "startProgress": 0.826,
+      "endProgress": 1.0
+    }
+  ],
+  "blackFloorVerification": [
+    {
+      "frame": "frame_0001.webp",
+      "tl_max_rgb": [
+        0,
+        0,
+        0
+      ],
+      "br_max_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": "frame_0057.webp",
+      "tl_max_rgb": [
+        0,
+        0,
+        0
+      ],
+      "br_max_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": "frame_0171.webp",
+      "tl_max_rgb": [
+        0,
+        0,
+        0
+      ],
+      "br_max_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": "frame_0290.webp",
+      "tl_max_rgb": [
+        0,
+        0,
+        0
+      ],
+      "br_max_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": "frame_0340.webp",
+      "tl_max_rgb": [
+        0,
+        0,
+        0
+      ],
+      "br_max_rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
